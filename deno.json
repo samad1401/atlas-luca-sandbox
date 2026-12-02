@@ -9,9 +9,20 @@
     "perf": "deno bench bench/"
   },
   "fmt": {
-    "include": ["src/", "tests/", "bench/"]
+    "include": [
+      "src/",
+      "tests/",
+      "bench/"
+    ]
   },
   "lint": {
-    "include": ["src/", "tests/", "bench/"]
+    "include": [
+      "src/",
+      "tests/",
+      "bench/"
+    ]
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1.0.99"
   }
 }
